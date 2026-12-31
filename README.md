@@ -56,10 +56,7 @@ npm run wallet -- info
 
 To understand the code rather than just run it, read
 [docs/READ-IN-AN-AFTERNOON.md](docs/READ-IN-AN-AFTERNOON.md): six modules,
-four hours, an exercise each. To go deeper, the
-[paid course](https://behrouzbk.github.io/plainchain/#course) removes the
-key functions from this codebase and has you write them back, chapter by
-chapter, with the node's own tests as the judge.
+four hours, an exercise each.
 
 The step-by-step walkthrough with the expected output of every command —
 paying between two wallets, mining, replace-by-fee, light-client
@@ -117,15 +114,11 @@ afford to lose on a chain built with it.
 
 Report a vulnerability privately per [SECURITY.md](SECURITY.md).
 
-## Course, training and services
+## Who builds it
 
-PlainChain is built by [Axieo Technologies Inc.](https://axieo.ca)
-
-- **The course:** six modules that remove real functions from this node
-  and have you write them back, with its tests as the judge. See
-  [axieo.ca/services#training](https://axieo.ca/services#training).
-- **Team workshops, private ledger pilots and architecture reviews:**
-  [axieo.ca](https://axieo.ca) or info@axieo.ca.
+PlainChain is maintained by [Axieo Technologies Inc.](https://axieo.ca), an
+independent AI security company in Toronto. It is free, open-source software
+and separate from the company's services.
 
 ## Licence
 
